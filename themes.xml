@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Kanis" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/kanis_navy</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <style name="Theme.Kanis.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/kanis_navy</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Kanis</item>
+    </style>
+</resources>
